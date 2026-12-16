@@ -1,0 +1,19 @@
+# Changelog
+
+All notable changes to this project are documented in this file. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
+
+## 1.0.0 - 2026-12-16
+
+First public release.
+
+### Added
+
+- **Software agency** template with an editorial dark/light design, persistent theme toggle, services, case studies, process, engagement models and a demo contact form.
+- **SaaS product** template with an SVG dashboard mock-up, features, steps, testimonials, an accessible monthly/yearly pricing toggle, FAQ and sign-up form.
+- **Freelance developer portfolio** template in a paper-and-ink style with a code-card hero, projects, services, timeline, testimonials, full-screen mobile menu and a fill-in-the-blanks contact form.
+- **Restaurant and food delivery** template with an illustrated hero, keyboard-accessible menu tabs, deals, delivery areas, reviews and table booking.
+- **Product launch** template with a configurable countdown (expiry state and quiet screen reader announcements), bento features, spec table, CSS-only colourway picker, pre-order bundles and notify forms.
+- **Mobile app download** template with SVG phone screens, generic download buttons, a scroll-snap screens carousel, stats, reviews, FAQ and a QR placeholder.
+- Gallery page with live, scaled previews of every template.
+- Local preview server (`npm start`).
+- Test suite: html-validate (recommended preset) plus `node:test` checks for page metadata, links and anchors, ARIA references, reduced motion and zero external requests.
