@@ -271,8 +271,12 @@ svg { display: block; max-width: 100%; height: auto; }
   margin: 0;
   padding: clamp(1.5rem, 3vw, 2.25rem);
   border-radius: var(--radius);
-  background: var(--ink);
-  color: var(--bg);
+  /* fixed colours: the yellow figures need a dark band in both themes */
+  background: #0f3d2e;
+  color: #effaf3;
+}
+@media (prefers-color-scheme: dark) {
+  .stats-list { background: var(--surface); border: 1px solid var(--line); }
 }
 .stats-list div { display: flex; flex-direction: column-reverse; text-align: center; padding: 0.5rem; }
 .stats-list dt { font-size: 0.9rem; opacity: 0.8; }
