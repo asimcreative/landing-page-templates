@@ -450,6 +450,7 @@ svg { display: block; max-width: 100%; height: auto; }
   .project-cover { box-shadow: 6px 6px 0 var(--ink); }
   .form-sentence { line-height: 2.1; }
   .form-sentence input { width: 100%; }
+  .form-sentence .punct { display: none; }
 }
 
 /* ---------- Reduced motion ---------- */
