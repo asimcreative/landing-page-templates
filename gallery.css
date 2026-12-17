@@ -43,7 +43,7 @@ body {
 a { color: inherit; }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
 
-.wrap { width: min(100% - 2.5rem, 1200px); margin-inline: auto; }
+.wrap { width: 100%; padding-inline: clamp(16px, 3vw, 48px); }
 
 .visually-hidden {
   position: absolute !important;
@@ -77,6 +77,12 @@ a { color: inherit; }
 }
 .lead { max-width: 46rem; margin: 0 0 1.75rem; font-size: clamp(1.05rem, 1.8vw, 1.25rem); color: var(--muted); }
 .facts { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0; padding: 0; list-style: none; }
+.intro .wrap { display: grid; gap: 0 clamp(2rem, 5vw, 5rem); align-items: end; }
+@media (min-width: 1100px) {
+  .intro .wrap { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); }
+  .intro .wrap > :not(.facts) { grid-column: 1; }
+  .intro .facts { grid-column: 2; grid-row: 1 / span 3; align-self: end; justify-content: flex-end; margin-bottom: 1.75rem; }
+}
 .facts li {
   padding: 0.35rem 0.85rem;
   border: 1px solid var(--line);
@@ -89,7 +95,7 @@ a { color: inherit; }
 /* Cards */
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 480px), 1fr));
   gap: 1.5rem;
   margin: 0;
   padding: 0;
@@ -161,6 +167,15 @@ a { color: inherit; }
 .howto ol { display: grid; gap: 0.75rem; margin: 0; padding-left: 1.25rem; color: var(--muted); }
 .howto strong { color: var(--text); }
 code { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: 0.9em; padding: 0.1em 0.35em; border-radius: 5px; background: var(--bg); }
+
+/* About and FAQ */
+.about { margin-block: clamp(3rem, 7vw, 5rem); }
+.about h2 { margin: 0 0 0.75rem; font-size: 1.5rem; letter-spacing: -0.02em; }
+.about > p { margin: 0 0 1.5rem; color: var(--muted); }
+.faq { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 1rem; }
+.faq div { padding: 1.25rem 1.35rem; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); }
+.faq h3 { margin: 0 0 0.35rem; font-size: 1.05rem; }
+.faq p { margin: 0; color: var(--muted); font-size: 0.95rem; }
 
 /* Footer */
 .footer { padding-block: 2rem 3rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.92rem; }

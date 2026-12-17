@@ -19,7 +19,7 @@
   --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-mono: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, "Liberation Mono", monospace;
 
-  --container: 1200px;
+  --container: 100%; /* full width; only the gutter pads the sides */
   --gutter: clamp(1.25rem, 4vw, 2.5rem);
   --header-h: 72px;
   color-scheme: dark;
