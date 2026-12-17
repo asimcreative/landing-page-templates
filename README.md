@@ -1,5 +1,7 @@
 # Landing Page Templates
 
+[![CI](https://github.com/asimcreative/landing-page-templates/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/landing-page-templates/actions/workflows/ci.yml)
+
 Six polished, responsive one-page landing templates in **plain HTML, modern CSS and a little vanilla JavaScript**. No frameworks, no CDN, no web fonts, no build step. Copy a folder, change the words and colours, upload.
 
 **Live demo:** <https://asimcreative.github.io/landing-page-templates/>
@@ -36,7 +38,7 @@ cd landing-page-templates
 npm start          # optional: tiny static server at http://127.0.0.1:8080/
 ```
 
-The pages also open straight from disk: double-click any `index.html`. `npm start` runs `scripts/serve.mjs` (Node 18+, no dependencies), which behaves like GitHub Pages (for example `/agency` redirects to `/agency/`).
+The pages also open straight from disk: double-click any `index.html`. `npm start` runs `scripts/serve.mjs` (no dependencies), which behaves like GitHub Pages (for example `/agency` redirects to `/agency/`).
 
 ## Use a template
 
