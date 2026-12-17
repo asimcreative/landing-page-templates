@@ -1,10 +1,12 @@
-# Landing Page Templates
+# Landing Page Templates: 6 free HTML and CSS one-page website templates
+
+Landing Page Templates is a free, open-source collection of six responsive one-page landing page templates in **plain HTML, modern CSS and a little vanilla JavaScript** for developers, freelancers and small businesses who want a fast landing page without a framework. No frameworks, no CDN, no web fonts, no build step: copy a folder, change the words and colours, upload. Built by [Muhammad Asim Saleem](https://www.asimsaleem.dev).
+
+**Live demo:** <https://asimcreative.github.io/landing-page-templates/> · **Get it:** `git clone https://github.com/asimcreative/landing-page-templates.git`
 
 [![CI](https://github.com/asimcreative/landing-page-templates/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/landing-page-templates/actions/workflows/ci.yml)
 
-Six polished, responsive one-page landing templates in **plain HTML, modern CSS and a little vanilla JavaScript**. No frameworks, no CDN, no web fonts, no build step. Copy a folder, change the words and colours, upload.
-
-**Live demo:** <https://asimcreative.github.io/landing-page-templates/>
+![Landing Page Templates gallery with live previews of the software agency and SaaS product templates](docs/screenshot.png)
 
 Each template has its own visual identity (type, palette, layout, shapes and illustrations), not one design recoloured six times. All illustrations are inline SVG drawn for this project, so there are no stock photos or third-party images to license.
 
@@ -19,6 +21,8 @@ Each template has its own visual identity (type, palette, layout, shapes and ill
 | **Product launch** (`product-launch/`) | After-dark neon, condensed uppercase type, bento tiles | **Launch countdown**, feature bento, spec table, CSS-only colourway picker, pre-order bundles, notify forms | [Open](https://asimcreative.github.io/landing-page-templates/product-launch/) |
 | **Mobile app** (`app/`) | Friendly mint and coral, rounded type, blobs | SVG phone screens, generic iOS/Android download buttons, screens carousel, stats, reviews, FAQ, QR placeholder | [Open](https://asimcreative.github.io/landing-page-templates/app/) |
 
+## Features
+
 Every template includes:
 
 - Semantic HTML5 landmarks, one `h1`, logical heading order and a skip link.
@@ -28,6 +32,7 @@ Every template includes:
 - Light and dark themes where they fit: a toggle that remembers the choice (agency, portfolio), the system setting (SaaS, app), or a single deliberate theme (dark product launch, warm-light restaurant).
 - Lighthouse-friendly markup: every inline SVG has `width`, `height` and `viewBox` so nothing shifts while loading, system font stacks, no render-blocking third parties, deferred scripts.
 - Demo forms that never send data anywhere (`action="#"` plus a friendly status message) until you connect them.
+- Full-width layouts: content spans the screen with side padding only, so wide monitors have no empty side areas.
 - Pakistan-flavoured but neutral placeholder content (Karachi, rupees, cash on delivery, committees), fictional brands and people, and `hello@example.com` as the contact address.
 
 ## Quick start
@@ -44,7 +49,7 @@ The pages also open straight from disk: double-click any `index.html`. `npm star
 
 1. **Copy one folder**, for example `saas/`. Each template is self-contained: `index.html`, `style.css` and `script.js`. Nothing is shared between folders.
 2. **Replace the content** in `index.html`. Search for `example.com` to find the canonical URL, Open Graph image and other placeholders.
-3. **Change colours and fonts** with the CSS custom properties at the top of `style.css` (`:root { --accent: ...; }`). Dark palettes sit right below the light ones.
+3. **Change colours and fonts** with the CSS custom properties at the top of `style.css` (`:root { --accent: ...; }`). Dark palettes sit right below the light ones. Content spans the full width with side padding (`--gutter`); set `--container` (`--wrap` in the portfolio) to a pixel value such as `1200px` if you prefer a centred column.
 4. **Connect the forms.** Each form has a comment above it. Set `action` to your endpoint (Formspree, Netlify Forms, a Laravel route, etc.) and remove the `data-demo-form` attribute so the demo handler in `script.js` stops intercepting it.
 5. **Publish** the folder to any static host: GitHub Pages, Netlify, Vercel, cPanel or an S3 bucket.
 
@@ -104,6 +109,28 @@ The templates target current versions of Chrome, Edge, Firefox and Safari (deskt
 - `text-wrap: balance`, `backdrop-filter` and `100dvh` are progressive enhancements and are ignored where unsupported.
 - All interactive features degrade gracefully without JavaScript: menus stay open, all restaurant menu categories are listed, the launch date is printed as text and the carousel is a native horizontal scroller.
 
+## FAQ
+
+### Are these landing page templates free?
+
+Yes. All six templates are open source under the [MIT licence](LICENSE), so you can use them for personal and client websites. A credit link is appreciated but not required.
+
+### Do the templates need a framework or a build step?
+
+No. Each template is plain HTML, CSS and a little vanilla JavaScript in its own folder, with no frameworks, no CDN, no web fonts and no build step. The pages even open straight from disk.
+
+### How do I use one of the templates?
+
+Copy one folder (`index.html`, `style.css` and `script.js`), edit the text in the HTML and the colours in the CSS custom properties at the top of `style.css`, then upload the folder to any static host such as GitHub Pages, Netlify or cPanel.
+
+### Do the contact and booking forms send email?
+
+No. The demo forms use `action="#"` and show a friendly status message. Set `action` to your own endpoint (Formspree, Netlify Forms, a Laravel route) and remove the `data-demo-form` attribute; see [Use a template](#use-a-template).
+
+### Are the templates responsive and accessible?
+
+Yes. Each has a skip link, landmarks, one `h1`, an accessible mobile menu button with `aria-expanded`, reduced motion support and layouts tested from phones to wide screens. `npm test` checks these rules on every page.
+
 ## Contributing
 
 Issues and pull requests are welcome. Please keep the ground rules of the project:
@@ -118,3 +145,5 @@ Issues and pull requests are welcome. Please keep the ground rules of the projec
 [MIT](LICENSE) &copy; 2026 Muhammad Asim Saleem. Use the templates for personal and commercial projects; a credit link is appreciated but not required.
 
 All brands, people, products and prices in the templates are fictional placeholders.
+
+Built by [Asim Saleem](https://www.asimsaleem.dev).
