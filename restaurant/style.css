@@ -20,7 +20,7 @@
   --body: "Trebuchet MS", "Gill Sans", "Gill Sans MT", system-ui, -apple-system, "Segoe UI", sans-serif;
   --hand: "Segoe Script", "Snell Roundhand", "Brush Script MT", "Apple Chancery", cursive;
 
-  --container: 1180px;
+  --container: 100%; /* full width; only the gutter pads the sides */
   --gutter: clamp(1.25rem, 4vw, 2.5rem);
   --radius: 22px;
   color-scheme: light;

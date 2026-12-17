@@ -18,7 +18,7 @@
   --sans: "Avenir Next", Avenir, "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
   --mono: ui-monospace, "SF Mono", "Cascadia Mono", Menlo, Consolas, monospace;
 
-  --wrap: 1120px;
+  --wrap: 100%; /* full width; only the gutter pads the sides */
   --gutter: clamp(1.25rem, 5vw, 3rem);
   --header-h: 76px;
   color-scheme: light;
