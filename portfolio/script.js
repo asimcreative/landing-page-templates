@@ -34,6 +34,16 @@
       }
     });
 
+    // The open menu covers the page, so close it when keyboard focus moves
+    // past it (Tab from the last link): otherwise the focused element would
+    // be hidden behind the menu.
+    menu.addEventListener("focusout", function (event) {
+      var next = event.relatedTarget;
+      if (next && !menu.contains(next) && !toggle.contains(next) && toggle.getAttribute("aria-expanded") === "true") {
+        setMenu(false);
+      }
+    });
+
     // Leaving the mobile layout resets the menu state.
     mobileQuery.addEventListener("change", function () { setMenu(false); });
   }

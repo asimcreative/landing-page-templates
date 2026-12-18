@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented in this file. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## Unreleased
+
+### Fixed
+
+- Portfolio template: the full-screen mobile menu now closes when keyboard focus leaves it (for example Tab from the last link). Before, focus moved to links in the page hidden behind the open menu, so keyboard users could not see where they were.
+
 ## 1.0.0 - 2026-12-16
 
 First public release.
