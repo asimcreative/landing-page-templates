@@ -100,6 +100,16 @@
     var email = form.querySelector('input[type="email"]');
     // The script shows its own messages. Without it the browser validates the form.
     form.noValidate = true;
+    // Once a field is corrected, stop marking it as wrong.
+    form.addEventListener("input", function (event) {
+      var field = event.target;
+      if (field.getAttribute("aria-invalid") !== "true" || !field.validity.valid) return;
+      field.removeAttribute("aria-invalid");
+      if (!form.querySelector('[aria-invalid="true"]')) {
+        formStatus.classList.remove("is-error");
+        formStatus.textContent = "";
+      }
+    });
     form.addEventListener("submit", function (event) {
       event.preventDefault();
       if (!email.checkValidity()) {
