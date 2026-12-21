@@ -81,6 +81,8 @@
       dateInput.min = today.toISOString().slice(0, 10);
     }
 
+    // The script shows its own messages. Without it the browser validates the form.
+    form.noValidate = true;
     form.addEventListener("submit", function (event) {
       event.preventDefault();
       var firstInvalid = null;
