@@ -7,6 +7,7 @@ All notable changes to this project are documented in this file. The format foll
 ### Fixed
 
 - Portfolio template: the full-screen mobile menu now closes when keyboard focus leaves it (for example Tab from the last link). Before, focus moved to links in the page hidden behind the open menu, so keyboard users could not see where they were.
+- The demo forms had `novalidate` in the HTML, so with JavaScript off (or `script.js` removed after connecting a form handler) empty forms and invalid email addresses were accepted. The script now switches the browser messages off itself, so native validation works without it.
 
 ## 1.0.0 - 2026-12-16
 

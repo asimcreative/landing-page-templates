@@ -107,7 +107,7 @@ The templates target current versions of Chrome, Edge, Firefox and Safari (deskt
 - `color-mix()` (Chrome 111+, Safari 16.2+, Firefox 113+) is used for a few translucent tints such as sticky header backgrounds. Older browsers show a transparent header instead.
 - The product launch colour picker uses `:has()` (Chrome 105+, Safari 15.4+, Firefox 121+). In older browsers the default colour simply stays selected.
 - `text-wrap: balance`, `backdrop-filter` and `100dvh` are progressive enhancements and are ignored where unsupported.
-- All interactive features degrade gracefully without JavaScript: menus stay open, all restaurant menu categories are listed, the launch date is printed as text and the carousel is a native horizontal scroller.
+- All interactive features degrade gracefully without JavaScript: menus stay open, all restaurant menu categories are listed, the launch date is printed as text, the browser validates the forms and the carousel is a native horizontal scroller.
 
 ## FAQ
 
