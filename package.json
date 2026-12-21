@@ -1,6 +1,6 @@
 {
   "name": "landing-page-templates",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Six responsive one-page landing templates in plain HTML, modern CSS and a little vanilla JS. No frameworks, no CDN, no build step.",
   "private": true,
   "type": "module",
