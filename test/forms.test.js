@@ -71,3 +71,17 @@ for (const dir of withForms) {
     assert.equal(status.textContent, '', 'the message is gone');
   });
 }
+
+test('restaurant: the booking phone number must be a number that can be called', () => {
+  const phone = load('restaurant', { script: true }).document.querySelector('input[type="tel"]');
+  const accepts = (value) => {
+    phone.value = value;
+    return phone.checkValidity();
+  };
+  for (const value of ['0300 1234567', '+92 300 1234567', '(021) 111-000-000', '0300.1234567', '3456789']) {
+    assert.ok(accepts(value), `${value} should be accepted`);
+  }
+  for (const value of ['call me', '12', '-------', '0300 abc 4567', '1234567890123456']) {
+    assert.ok(!accepts(value), `${value} should be rejected`);
+  }
+});
