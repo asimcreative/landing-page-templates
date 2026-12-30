@@ -407,7 +407,7 @@
             </div>
             <div class="field">
               <label for="r-phone">Phone</label>
-              <input id="r-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
+              <input id="r-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" pattern="[+\(\)\.\- ]*([0-9][\(\)\.\- ]*){7,15}" title="A phone number with 7 to 15 digits" required>
             </div>
             <div class="field">
               <label for="r-date">Date</label>

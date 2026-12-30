@@ -103,7 +103,7 @@
         if (!valid && !firstInvalid) firstInvalid = field;
       });
       if (firstInvalid) {
-        status.textContent = "Please add your name, phone number and a date from today onwards.";
+        status.textContent = "Please add your name, a phone number we can call and a date from today onwards.";
         status.classList.add("is-error");
         firstInvalid.focus();
         return;
